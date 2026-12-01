@@ -1,3 +1,4 @@
+# yaml-language-server: $schema=../schema.json
 framework:
   validation:
     email_validation_mode: html5
